@@ -239,6 +239,16 @@ client.actions.submit_decision(ActionApprovalRequest(
 
 ---
 
+## AI Coding Agent Skill (`SKILL.md`)
+
+Integrating this SDK with an AI coding agent (Claude Code, Codex, Cursor, Antigravity)? Load [`SKILL.md`](SKILL.md) directly into your workspace or install it via:
+
+```bash
+npx skills add Omnesight/omnesight-python
+```
+
+---
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) for details.
